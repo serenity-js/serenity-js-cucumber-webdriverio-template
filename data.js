@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 2142,
-    "startedAt": "2026-08-20T12:44:16.087Z",
-    "finishedAt": "2026-08-20T12:44:18.229Z",
+    "duration": 3468,
+    "startedAt": "2026-12-31T18:39:45.092Z",
+    "finishedAt": "2026-12-31T18:39:48.560Z",
     "testRunner": "Cucumber"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "Using username and password to log in",
       "category": "Form-Based Authentication",
       "outcome": "SUCCESS",
-      "duration": 2142,
-      "startedAt": "2026-08-20T12:44:16.087Z",
+      "duration": 3468,
+      "startedAt": "2026-12-31T18:39:45.092Z",
       "source": {
         "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
         "line": 24
@@ -30,7 +30,7 @@ window.__SERENITY_REPORT_DATA__ = {
       "tags": [
         {
           "type": "browser",
-          "name": "chrome 152.0.7977.54"
+          "name": "chrome 159.0.8154.112"
         },
         {
           "type": "platform",
@@ -53,9 +53,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "executionHistory": [
         {
           "outcome": "SUCCESS",
-          "run": "2232",
-          "timestamp": "2026-08-20T12:44:16.087Z",
-          "duration": 2142,
+          "run": "2234",
+          "timestamp": "2026-12-31T18:39:45.092Z",
+          "duration": 3468,
           "activities": []
         }
       ],
@@ -103,20 +103,20 @@ window.__SERENITY_REPORT_DATA__ = {
               "outcome": "succeeded"
             },
             "outcome": "SUCCESS",
-            "duration": 1180,
+            "duration": 2206,
             "activities": [
               {
                 "name": "Given Alice starts with the \"Form Authentication\" example",
                 "outcome": "SUCCESS",
-                "duration": 797,
+                "duration": 1744,
                 "children": [
                   {
                     "name": "Alice navigates to \"/\"",
                     "outcome": "SUCCESS",
-                    "duration": 209,
+                    "duration": 909,
                     "children": [],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:14.926Z",
+                    "startedAt": "2026-12-31T18:39:42.899Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                       "line": 171,
@@ -126,15 +126,15 @@ window.__SERENITY_REPORT_DATA__ = {
                   {
                     "name": "Alice picks example called Form Authentication",
                     "outcome": "SUCCESS",
-                    "duration": 549,
+                    "duration": 801,
                     "children": [
                       {
                         "name": "Alice clicks on the first of available examples where Text does equal \"Form Authentication\"",
                         "outcome": "SUCCESS",
-                        "duration": 538,
+                        "duration": 791,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:15.145Z",
+                        "startedAt": "2026-12-31T18:39:43.819Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/examples/PickExample.ts",
                           "line": 13,
@@ -143,7 +143,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:15.145Z",
+                    "startedAt": "2026-12-31T18:39:43.819Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/step-definitions/the-internet.steps.ts",
                       "line": 17,
@@ -152,7 +152,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:44:14.909Z",
+                "startedAt": "2026-12-31T18:39:42.887Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
                   "line": 8
@@ -161,20 +161,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When she logs in using \"tomsmith\" and \"SuperSecretPassword!\"",
                 "outcome": "SUCCESS",
-                "duration": 213,
+                "duration": 355,
                 "children": [
                   {
                     "name": "Alice logs in as tomsmith",
                     "outcome": "SUCCESS",
-                    "duration": 195,
+                    "duration": 339,
                     "children": [
                       {
                         "name": "Alice enters \"tomsmith\" into username field",
                         "outcome": "SUCCESS",
-                        "duration": 44,
+                        "duration": 37,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:15.713Z",
+                        "startedAt": "2026-12-31T18:39:44.637Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/Authenticate.ts",
                           "line": 20,
@@ -184,10 +184,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice enters \"SuperSecretPassword!\" into password field",
                         "outcome": "SUCCESS",
-                        "duration": 44,
+                        "duration": 32,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:15.768Z",
+                        "startedAt": "2026-12-31T18:39:44.685Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/Authenticate.ts",
                           "line": 21,
@@ -197,10 +197,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice clicks on login button",
                         "outcome": "SUCCESS",
-                        "duration": 75,
+                        "duration": 239,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:15.822Z",
+                        "startedAt": "2026-12-31T18:39:44.727Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/Authenticate.ts",
                           "line": 22,
@@ -209,7 +209,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:15.713Z",
+                    "startedAt": "2026-12-31T18:39:44.637Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/step-definitions/the-internet.steps.ts",
                       "line": 23,
@@ -218,7 +218,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:44:15.706Z",
+                "startedAt": "2026-12-31T18:39:44.632Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
                   "line": 18
@@ -227,25 +227,25 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should see that authentication has succeeded",
                 "outcome": "SUCCESS",
-                "duration": 140,
+                "duration": 80,
                 "children": [
                   {
                     "name": "Alice verifies that authentication has succeeded",
                     "outcome": "SUCCESS",
-                    "duration": 118,
+                    "duration": 64,
                     "children": [
                       {
                         "name": "Alice verifies that flash alert is present",
                         "outcome": "SUCCESS",
-                        "duration": 83,
+                        "duration": 33,
                         "children": [
                           {
                             "name": "Alice ensures that flash message does become visible",
                             "outcome": "SUCCESS",
-                            "duration": 72,
+                            "duration": 23,
                             "children": [],
                             "type": "Task",
-                            "startedAt": "2026-08-20T12:44:15.932Z",
+                            "startedAt": "2026-12-31T18:39:44.992Z",
                             "location": {
                               "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                               "line": 171,
@@ -254,7 +254,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           }
                         ],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:15.932Z",
+                        "startedAt": "2026-12-31T18:39:44.992Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/VerifyAuthentication.ts",
                           "line": 15,
@@ -264,10 +264,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice ensures that the text of flash message does include \"You logged into a secure area!\"",
                         "outcome": "SUCCESS",
-                        "duration": 14,
+                        "duration": 10,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.025Z",
+                        "startedAt": "2026-12-31T18:39:45.035Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                           "line": 135,
@@ -276,7 +276,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:15.931Z",
+                    "startedAt": "2026-12-31T18:39:44.992Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/step-definitions/the-internet.steps.ts",
                       "line": 36,
@@ -285,7 +285,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:44:15.920Z",
+                "startedAt": "2026-12-31T18:39:44.987Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
                   "line": 19
@@ -301,20 +301,20 @@ window.__SERENITY_REPORT_DATA__ = {
               "outcome": "failed"
             },
             "outcome": "SUCCESS",
-            "duration": 962,
+            "duration": 1262,
             "activities": [
               {
                 "name": "Given Alice starts with the \"Form Authentication\" example",
                 "outcome": "SUCCESS",
-                "duration": 570,
+                "duration": 806,
                 "children": [
                   {
                     "name": "Alice navigates to \"/\"",
                     "outcome": "SUCCESS",
-                    "duration": 64,
+                    "duration": 126,
                     "children": [],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:16.096Z",
+                    "startedAt": "2026-12-31T18:39:45.097Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                       "line": 171,
@@ -324,15 +324,15 @@ window.__SERENITY_REPORT_DATA__ = {
                   {
                     "name": "Alice picks example called Form Authentication",
                     "outcome": "SUCCESS",
-                    "duration": 477,
+                    "duration": 655,
                     "children": [
                       {
                         "name": "Alice clicks on the first of available examples where Text does equal \"Form Authentication\"",
                         "outcome": "SUCCESS",
-                        "duration": 466,
+                        "duration": 644,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.172Z",
+                        "startedAt": "2026-12-31T18:39:45.234Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/examples/PickExample.ts",
                           "line": 13,
@@ -341,7 +341,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:16.171Z",
+                    "startedAt": "2026-12-31T18:39:45.234Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/step-definitions/the-internet.steps.ts",
                       "line": 17,
@@ -350,7 +350,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:44:16.089Z",
+                "startedAt": "2026-12-31T18:39:45.093Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
                   "line": 8
@@ -359,20 +359,20 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "When she logs in using \"foobar\" and \"barfoo\"",
                 "outcome": "SUCCESS",
-                "duration": 189,
+                "duration": 151,
                 "children": [
                   {
                     "name": "Alice logs in as foobar",
                     "outcome": "SUCCESS",
-                    "duration": 172,
+                    "duration": 135,
                     "children": [
                       {
                         "name": "Alice enters \"foobar\" into username field",
                         "outcome": "SUCCESS",
-                        "duration": 35,
+                        "duration": 28,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.665Z",
+                        "startedAt": "2026-12-31T18:39:45.904Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/Authenticate.ts",
                           "line": 20,
@@ -382,10 +382,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice enters \"barfoo\" into password field",
                         "outcome": "SUCCESS",
-                        "duration": 33,
+                        "duration": 25,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.710Z",
+                        "startedAt": "2026-12-31T18:39:45.943Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/Authenticate.ts",
                           "line": 21,
@@ -395,10 +395,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice clicks on login button",
                         "outcome": "SUCCESS",
-                        "duration": 73,
+                        "duration": 51,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.754Z",
+                        "startedAt": "2026-12-31T18:39:45.978Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/Authenticate.ts",
                           "line": 22,
@@ -407,7 +407,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:16.665Z",
+                    "startedAt": "2026-12-31T18:39:45.904Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/step-definitions/the-internet.steps.ts",
                       "line": 23,
@@ -416,7 +416,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:44:16.659Z",
+                "startedAt": "2026-12-31T18:39:45.899Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
                   "line": 18
@@ -425,25 +425,25 @@ window.__SERENITY_REPORT_DATA__ = {
               {
                 "name": "Then she should see that authentication has failed",
                 "outcome": "SUCCESS",
-                "duration": 180,
+                "duration": 283,
                 "children": [
                   {
                     "name": "Alice verifies that authentication has failed",
                     "outcome": "SUCCESS",
-                    "duration": 160,
+                    "duration": 267,
                     "children": [
                       {
                         "name": "Alice verifies that flash alert is present",
                         "outcome": "SUCCESS",
-                        "duration": 126,
+                        "duration": 235,
                         "children": [
                           {
                             "name": "Alice ensures that flash message does become visible",
                             "outcome": "SUCCESS",
-                            "duration": 115,
+                            "duration": 224,
                             "children": [],
                             "type": "Task",
-                            "startedAt": "2026-08-20T12:44:16.858Z",
+                            "startedAt": "2026-12-31T18:39:46.055Z",
                             "location": {
                               "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                               "line": 171,
@@ -452,7 +452,7 @@ window.__SERENITY_REPORT_DATA__ = {
                           }
                         ],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.858Z",
+                        "startedAt": "2026-12-31T18:39:46.054Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/test/authentication/VerifyAuthentication.ts",
                           "line": 21,
@@ -462,10 +462,10 @@ window.__SERENITY_REPORT_DATA__ = {
                       {
                         "name": "Alice ensures that the text of flash message does include \"Your username is invalid!\"",
                         "outcome": "SUCCESS",
-                        "duration": 13,
+                        "duration": 12,
                         "children": [],
                         "type": "Task",
-                        "startedAt": "2026-08-20T12:44:16.994Z",
+                        "startedAt": "2026-12-31T18:39:46.299Z",
                         "location": {
                           "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/node_modules/@serenity-js/cucumber/src/adapter/CucumberCLIAdapter.ts",
                           "line": 135,
@@ -474,7 +474,7 @@ window.__SERENITY_REPORT_DATA__ = {
                       }
                     ],
                     "type": "Task",
-                    "startedAt": "2026-08-20T12:44:16.857Z",
+                    "startedAt": "2026-12-31T18:39:46.054Z",
                     "location": {
                       "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/step-definitions/the-internet.steps.ts",
                       "line": 36,
@@ -483,7 +483,7 @@ window.__SERENITY_REPORT_DATA__ = {
                   }
                 ],
                 "type": "Task",
-                "startedAt": "2026-08-20T12:44:16.848Z",
+                "startedAt": "2026-12-31T18:39:46.050Z",
                 "location": {
                   "path": "/__w/serenity-js-cucumber-webdriverio-template/serenity-js-cucumber-webdriverio-template/features/authentication/form-based_authentication.feature",
                   "line": 19
@@ -497,8 +497,8 @@ window.__SERENITY_REPORT_DATA__ = {
   ],
   "history": [
     {
-      "timestamp": "2026-08-20T12:44:16.087Z",
-      "duration": 2142,
+      "timestamp": "2026-12-31T18:39:45.092Z",
+      "duration": 3468,
       "outcomes": {
         "passed": 1,
         "failed": 0,
@@ -507,13 +507,13 @@ window.__SERENITY_REPORT_DATA__ = {
         "compromised": 0,
         "error": 0
       },
-      "label": "2232",
-      "slowest": 2142,
-      "fastest": 2142,
-      "average": 2142,
-      "commit": "965f7c6e53c871bd8600bec80920e98fd0aa301b",
+      "label": "2234",
+      "slowest": 3468,
+      "fastest": 3468,
+      "average": 3468,
+      "commit": "932b809fd87ac66c0ffe1a2e5cc595dd3e4acbb1",
       "branch": "main",
-      "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template/actions/runs/32370290858",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template/actions/runs/53018494899",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template",
       "score": {
         "confidence": 100,
@@ -526,7 +526,7 @@ window.__SERENITY_REPORT_DATA__ = {
   "tags": [
     {
       "type": "browser",
-      "name": "chrome 152.0.7977.54",
+      "name": "chrome 159.0.8154.112",
       "scenarioCount": 1,
       "passed": 1,
       "failed": 0,
@@ -572,7 +572,7 @@ window.__SERENITY_REPORT_DATA__ = {
     "nodeVersion": "v24.19.0",
     "os": {
       "name": "linux",
-      "version": "6.17.0-1022-azure",
+      "version": "7.0.0-1021-aws",
       "arch": "x64"
     },
     "serenityVersion": "3.45.8",
@@ -583,17 +583,17 @@ window.__SERENITY_REPORT_DATA__ = {
     "browsers": [
       {
         "name": "chrome",
-        "version": "152.0.7977.54"
+        "version": "159.0.8154.112"
       }
     ],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "2232",
+      "buildNumber": "2234",
       "branch": "main",
-      "commit": "965f7c6e53c871bd8600bec80920e98fd0aa301b",
-      "commitMessage": "Merge pull request #926 from serenity-js/docs/improve-readme-onboarding",
-      "commitAuthor": "Jan Molak",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template/actions/runs/32370290858",
+      "commit": "932b809fd87ac66c0ffe1a2e5cc595dd3e4acbb1",
+      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#927)",
+      "commitAuthor": "Serenity/JS Agent",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template/actions/runs/53018494899",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-cucumber-webdriverio-template",
       "triggeredBy": "jan-molak"
